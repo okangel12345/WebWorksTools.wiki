@@ -1,1 +1,1 @@
-Welcome to the WebWorksTools wiki!
+Welcome to the WebWorksTools wiki
