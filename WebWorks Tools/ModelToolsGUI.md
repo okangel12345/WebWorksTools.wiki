@@ -1,4 +1,4 @@
-# <img src="../ApplicationIcons/ModelTools_icon.ico" alt="WebWorks Icon" width="25" height="25" style="margin-right: 10px;">Model Tools GUI
+# Model Tools GUI
 ## About
 
 
