@@ -2,18 +2,19 @@
 
 WebWorks contains various settings you can modify to customize your experience. Below is an overview of what each setting does:
 
-- **Author name**:  
-  Sets the base author name. This name will be automatically filled in each time you open the "Pack as .stage..." window.
-
-- **Preferred game**:  
-  Sets the base game. This will be pre-filled each time you pack a file as `.stage`.
+- **Author name & Preferred game**:  
+  Sets the base author name and game. They will be automatically filled in each time you open the "Pack as .stage..." window.
 
 - **Load modded TOCs**:  
-  - If **disabled**, the tool will look for `toc.BAK` in the same directory by default.  
+  - If **disabled**, the tool will look for `toc.BAK` in the same directory by default when loading a TOC.
   - If **enabled**, it will default to the input path provided.
 
 - **Enable experimental features**:  
-  Enables experimental tools and features. For more details, refer to [Tool Experiments](ToolExperiments.md).
+  Enables experimental tools and features. For more details, refer to [Tool Experiments](Tool%20Experiments.md).
+
+- **Auto-load most recent TOC**:
+  - If **enabled**, the tool will automaticlly load the most recent TOC.
+  - You can alternatively load the most recent TOC with the keyoard shortcut `Ctrl + Shift + T` or by selecting it under **File > Load Recent...**
 
 ![Settings window](Screenshots/Settings.png)
 
