@@ -15,7 +15,7 @@ Supported games:
 
 ## Getting Started
 ### Loading a .material
-![Spandex Window](../Screenshots/Spandex_screenshot.png)
+![Spandex Window](/Screenshots/Spandex_screenshot.png)
 
 Click **Load Material** to start loading the material. If everything goes through correctly you should see the material's numeric and string inputs on the top and bottom panels.
 You can resize these panels by positioning your cursor very slightly above the bottom panel.
