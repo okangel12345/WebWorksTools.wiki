@@ -34,21 +34,21 @@ Before installing the tool, ensure you have the following:
 ## Tools Overview
 WebWorks provides a comprehensive suite of tools designed to empower modders with the ability to create, and modify game assets. Below is an overview of the available tools, click any of the links to learn more and get started:
 
-### <img src="ApplicationIcons/WebWorks_icon.ico" alt="WebWorks Icon" width="20" height="20" style="margin-right: 10px;"> [Modding Tool](GitDocuments/ModdingTool.md)
+### <img src="ApplicationIcons/WebWorks_icon.ico" alt="WebWorks Icon" width="20" height="20" style="margin-right: 10px;"> [Modding Tool](WebWorks%20Tools/ModdingTool.md)
 
 A versatile tool for extracting, viewing, and replacing in-game assets. It supports a wide range of file formats and allows for seamless integration of custom content into supported games. Key features include:
 
 - Asset Extraction: Unpack game files to access textures, models, and other resources.
 - Asset Replacement: Replace in-game assets and pack mods as .stage.
 
-### <img src="ApplicationIcons/Spandex_icon.ico" alt="Spandex Icon" width="20" height="20" style="margin-right: 10px;"> [Spandex](GitDocuments/Spandex.md)
+### <img src="ApplicationIcons/Spandex_icon.ico" alt="Spandex Icon" width="20" height="20" style="margin-right: 10px;"> [Spandex](WebWorks%20Tools/Spandex.md)
 
 A specialized tool for editing .material files, enabling modders to customize material properties such as textures and materialgraphs. Features include:
 
 - Material Editing: Modify material parameters to achieve desired visual effects.
 - Texture Mapping: Easily map custom textures to materials.
 
-### <img src="ApplicationIcons/SilkTexture_icon.ico" alt="SilkTexture Icon" width="20" height="20" style="margin-right: 10px;"> [Silk Texture](GitDocuments/SilkTexture.md)
+### <img src="ApplicationIcons/SilkTexture_icon.ico" alt="SilkTexture Icon" width="20" height="20" style="margin-right: 10px;"> [Silk Texture](WebWorks%20Tools/SilkTexture.md)
 
 A powerful texture conversion tool that supports seamless conversion between .texture and .dds formats. Key functionalities include:
 
@@ -56,13 +56,13 @@ A powerful texture conversion tool that supports seamless conversion between .te
 - Batch Conversion: Process multiple texture files simultaneously.
 - Upscaling Support: Upscale any in-game texture up to 8K quality.
 
-### <img src="ApplicationIcons/ConfigWeaver_icon.ico" alt="ConfigWeaver Icon" width="20" height="20" style="margin-right: 10px;"> [Config Weaver](GitDocuments/ConfigWeaver.md)
+### <img src="ApplicationIcons/ConfigWeaver_icon.ico" alt="ConfigWeaver Icon" width="20" height="20" style="margin-right: 10px;"> [Config Weaver](WebWorks%20Tools/ConfigWeaver.md)
 
 A versatile tool for converting and editing configuration files. Key functionalities include:
 
 - Config Conversion: Easily convert .config files to .json and vice versa for easy tweaking and customization.
 
-### <img src="ApplicationIcons/ModelTools_icon.ico" alt="ModelToolsGUI Icon" width="20" height="20" style="margin-right: 10px;"> [Model Tools GUI](GitDocuments/ModelToolsGUI.md)
+### <img src="ApplicationIcons/ModelTools_icon.ico" alt="ModelToolsGUI Icon" width="20" height="20" style="margin-right: 10px;"> [Model Tools GUI](WebWorks%20Tools/ModelToolsGUI.md)
 
 A user-friendly interface for a variety of model-related tools, designed to simplify the process of editing and optimizing 3D models. Features include:
 

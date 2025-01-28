@@ -1,25 +1,5 @@
-# Settings
-
-WebWorks contains various settings you can modify to customize your experience. Below is an overview of what each setting does:
-
-- **Author name & Preferred game**:  
-  Sets the base author name and game. They will be automatically filled in each time you open the "Pack as .stage..." window.
-
-- **Load modded TOCs**:  
-  - If **disabled**, the tool will look for `toc.BAK` in the same directory by default when loading a TOC.
-  - If **enabled**, it will default to the input path provided.
-
-- **Enable experimental features**:  
-  Enables experimental tools and features. For more details, refer to [Tool Experiments](Tool%20Experiments.md).
-
-- **Auto-load most recent TOC**:
-  - If **enabled**, the tool will automaticlly load the most recent TOC.
-  - You can alternatively load the most recent TOC with the keyoard shortcut `Ctrl + Shift + T` or by selecting it under **File > Load Recent...**
-
-![Settings window](Screenshots/Settings.png)
-
 # Menus and shortcuts
-![Menus screenshot](Screenshots/Menus.png)
+![Menus screenshot](../Screenshots/Menus_image.png)
 ### File
 | Command            | Shortcut           | Function                                                                   |
 | ------------------ | ------------------ | -------------------------------------------------------------------------- |
@@ -40,11 +20,11 @@ WebWorks contains various settings you can modify to customize your experience. 
 | --------------------- | ---------- | ------------------------------------------------------------------------ |
 | **Home**              | -          | Displays the home wallpaper.                                             |
 | **Calculate hash...** | `Ctrl + H` | Opens the hash tool to calculate CRC-32 or CRC-64 for any input string.  |
-| **Modding Tool**      | `Ctrl + 1` | Displays the modding environment.                                        |
-| **Spandex**           | `Ctrl + 2` | Opens [Spandex](Soandex.md) (material editor) within WebWorks.           |
-| **Silk Texture**      | `Ctrl + 3` | Opens [Silk Texture](SilkTexture.md) (texture editor) within WebWorks.   |
-| **Config Weaver**     | `Ctrl + 4` | Opens [Config Weaver](ConfigWeaver.md) (config editor) within WebWorks.  |
-| **Model Tools GUI**   | `Ctrl + 5` | Opens [Model Tools GUI](ModelToolsGUI.md) (model tools) within WebWorks. |
+| **Modding Tool**      | `Ctrl + 1` | Displays the [Modding Tool](../WebWorks%20Tools/ModdingTool.md) environment.                                        |
+| **Spandex**           | `Ctrl + 2` | Opens [Spandex](../WebWorks%20Tools/Spandex.md) (material editor) within WebWorks.           |
+| **Silk Texture**      | `Ctrl + 3` | Opens [Silk Texture](../WebWorks%20Tools/SilkTexture.md) (texture editor) within WebWorks.   |
+| **Config Weaver**     | `Ctrl + 4` | Opens [Config Weaver](../WebWorks%20Tools/ConfigWeaver.md) (config editor) within WebWorks.  |
+| **Model Tools GUI**   | `Ctrl + 5` | Opens [Model Tools GUI](../WebWorks%20Tools/ModelToolsGUI.md) (model tools) within WebWorks. |
 
 ### Help
 | Command         | Shortcut | Function                                                               |
