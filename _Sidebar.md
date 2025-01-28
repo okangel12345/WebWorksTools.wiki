@@ -1,7 +1,7 @@
 - **[[Home]]**
 - **WebWorks Tools**  
   - [[ModdingTool]]  
-  - [[ModdingTool]Test]  
-  - [[ModdingTool]]  
-  - [[ModdingTool]]  
+  - [[Spandex]]  
+  - [[SilkTexture]]  
   - [[ConfigWeaver]]  
+  - [[ModelToolsGUI]]  
